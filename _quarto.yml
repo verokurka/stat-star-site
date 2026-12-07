@@ -1,10 +1,12 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - CNAME
 
 website:
   title: "Stat Star Statistics"
-  site-url: "https://verokurka.github.io/stat-star/"   # TODO: confirm repo name / custom short link
+  site-url: "https://statstarstatistics.com/"
   description: "Statistics and data help for environmental monitoring, health and science programs in Alaska."
 
 format:
