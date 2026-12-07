@@ -1,0 +1,29 @@
+:root { --star: #1f4e79; --accent: #e3a21a; --ink: #1d2733; --soft: #f4f7fa; }
+body { color: var(--ink); font-size: 1.07rem; line-height: 1.6; }
+main.content { max-width: 760px; margin: 0 auto; padding: 0 1.1rem; }
+#title-block-header { display: none; }
+.hero { padding: 3.2rem 0 2rem; border-bottom: 1px solid #e3e8ee; }
+.hero h1 { font-size: 2.3rem; color: var(--star); margin: 0 0 .3rem; font-weight: 700; }
+.hero .tagline { font-size: 1.3rem; margin: 0 0 1rem; }
+.hero .who { color: #4a5868; margin: 0 0 1.5rem; }
+.btn-row { display: flex; flex-wrap: wrap; gap: .7rem; }
+.btn-main, .btn-alt { display: inline-block; padding: .7rem 1.3rem; border-radius: 6px; font-weight: 600; text-decoration: none; }
+.btn-main { background: var(--star); color: #fff !important; }
+.btn-alt { border: 2px solid var(--star); color: var(--star) !important; }
+h2 { color: var(--star); font-size: 1.45rem; margin-top: 2.6rem; padding-bottom: .3rem; border-bottom: 3px solid var(--accent); display: inline-block; }
+.project { background: var(--soft); border-radius: 8px; padding: 1rem 1.2rem; margin: 1rem 0; }
+.project h3 { font-size: 1.12rem; margin: 0 0 .4rem; }
+.project p { margin: 0 0 .5rem; }
+.links a { margin-right: 1rem; font-weight: 600; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; margin: .8rem 0; padding-left: 2.6rem; position: relative; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; text-align: center; line-height: 1.9rem; }
+.todo { background: #fff3cd; border: 1px dashed #c99a00; padding: 0 .3rem; border-radius: 3px; font-size: .92em; }
+.contact-box { background: var(--soft); border-radius: 8px; padding: 1.2rem; }
+.contact-box form { display: grid; gap: .6rem; margin-top: 1rem; }
+.contact-box input, .contact-box textarea { width: 100%; padding: .55rem; border: 1px solid #c8d1db; border-radius: 5px; font: inherit; }
+.contact-box button { justify-self: start; }
+.updated { color: #6b7785; font-size: .9rem; margin: 2.5rem 0 2rem; text-align: center; }
+details { margin: .6rem 0; border-bottom: 1px solid #e3e8ee; padding-bottom: .6rem; }
+summary { font-weight: 600; cursor: pointer; }
+@media (max-width: 576px) { .hero { padding-top: 2rem; } .hero h1 { font-size: 1.9rem; } .btn-main, .btn-alt { width: 100%; text-align: center; } }

@@ -1,0 +1,125 @@
+---
+title: "Stat Star Statistics"
+pagetitle: "Stat Star Statistics | Verónica Kurka"
+---
+
+<!--
+DRAFT, Dec 7 2026. NOT PUBLIC until the Alaska business license is approved (PRD §8).
+Everything marked class="todo" is a placeholder. Search this file for "TODO" before publishing.
+Open decisions used here (Claude's suggestion, change if you decide otherwise):
+  - free call = 30 min
+  - R help = excluded (Vero, Dec 7)
+  - $300 data check = credited toward the full project
+-->
+
+::: {.hero}
+# Stat Star Statistics
+
+[Turning monitoring, survey and health data into clear reports and dashboards.]{.tagline}
+<!-- TODO: tagline is Claude's suggestion -->
+
+[Verónica Kurka, MS Biostatistics candidate, University of Florida · Wasilla, Alaska]{.who}
+
+::: {.btn-row}
+[Email me](mailto:vero@statstarstatistics.com){.btn-main} [See my work](#work){.btn-alt}
+:::
+:::
+
+## Hi, I'm Vero {#intro}
+
+I help environmental, health and research programs make sense of their data. Before statistics, I worked as a microbiologist at the Alaska DEC Environmental Health Lab, so I know what it takes to produce monitoring data and what it needs to say at the end. I work in English and Spanish.
+
+## Services {#services}
+
+- Dashboards for monitoring and program data
+- Reports and charts for funders, boards and the public
+- Survey analysis
+- Statistics for grant proposals and reports
+- Data cleaning and organizing messy spreadsheets
+
+## What you get {#deliverables}
+
+- A written report in plain language
+- Publication-ready charts
+- An interactive dashboard, when it fits the project
+- Documented code, so the work can be checked and re-run
+- A walkthrough call to go over the results
+
+## Who I work with {#who}
+
+Tribal environmental programs, state and federal agencies, nonprofits, health programs, and researchers.
+
+## Work {#work}
+
+::: {.project}
+### PST Explorer: Alaska shellfish toxin monitoring data
+<!-- TODO: confirm final title and the 2-3 lines below -->
+Public shellfish biotoxin records from Alaska monitoring programs, cleaned and combined into one dataset. I built an interactive explorer so anyone can look up results by site, species and year, and see when toxin levels crossed the safety limit.
+
+[[Open the app](https://rxa3d5-ver0nica0m0-quezada0rodr0guez.shinyapps.io/pst-explorer/)]{.links}
+<!-- Report dropped for now; code repo stays private (tribal data). Vero, Dec 7 -->
+:::
+
+::: {.project}
+### Medical appointment no-show risk dashboard
+A public dataset of medical appointments, used to find who misses appointments and why. I cleaned the data, found that longer waits and younger patients go with more no-shows (about 20% overall), and built a baseline logistic regression to help rank patients for reminder outreach. The dashboard lets programs explore no-show rates by wait time, SMS reminders, age and weekday.
+
+[[Dashboard](https://public.tableau.com/app/profile/ver.nica.kurka/viz/MedicalAppointmentNo-ShowAnalysis_17796763435720/Dashboard1) [Code](https://github.com/verokurka/Medical-Appointment-No-Show-Risk-Dashboard)]{.links}
+:::
+
+<!-- TODO: add the BRFSS survey sample here when it's done:
+::: {.project}
+### Survey analysis sample (BRFSS)
+...
+:::
+-->
+
+## About {#about}
+
+I'm a QFB (pharmaceutical chemist-biologist) from the Universidad de Guadalajara and an MS Biostatistics (Health Data Science) candidate at the University of Florida, finishing in 2028. At the Alaska DEC Environmental Health Lab I ran PSP bioassays and food, shellfish and water microbiology, with quality control and chain of custody built into every sample. I live in Wasilla and speak Spanish and English.
+
+<!-- TODO (optional): headshot -->
+
+## How it works {#how}
+
+1. **Free 30-minute call.** Tell me about your data and what you need from it.
+2. **Data check, $300.** I look through your data and tell you what it can and can't answer. If you go ahead, the $300 is credited toward the full project.
+3. **Fixed-price project.** You get a price before I start, and it doesn't change unless the scope does.
+
+## FAQ {#faq}
+
+<details><summary>How much does it cost?</summary>
+The data check is $300, credited toward the full project if you go ahead. Full projects are a fixed price, agreed before I start.
+</details>
+
+<details><summary>Is my data safe?</summary>
+Your data stays yours. I never upload it to AI tools, we agree on where it's stored, tribal programs approve every output before it's shared, and all of this goes in the contract.
+</details>
+
+<details><summary>What are your qualifications?</summary>
+MS Biostatistics (Health Data Science) candidate at the University of Florida, a QFB degree, and lab experience as a microbiologist at the Alaska DEC Environmental Health Lab. See [About](#about).
+</details>
+
+<details><summary>¿Trabajas en español?</summary>
+Sí. Puedo trabajar contigo, tus reportes y tus encuestas en español o en inglés.
+</details>
+
+## Contact {#contact}
+
+::: {.contact-box}
+**Email:** [vero@statstarstatistics.com](mailto:vero@statstarstatistics.com)  
+**LinkedIn:** [linkedin.com/in/veroquezada](https://www.linkedin.com/in/veroquezada/)  
+**GitHub:** [github.com/verokurka](https://github.com/verokurka)
+
+```{=html}
+<form action="mailto:vero@statstarstatistics.com" method="post" enctype="text/plain">
+  <input name="name" placeholder="Your name" required>
+  <input name="email" type="email" placeholder="Your email" required>
+  <textarea name="message" rows="4" placeholder="What data do you have, and what do you need from it?" required></textarea>
+  <button class="btn-main" type="submit">Send</button>
+</form>
+```
+<!-- TODO: swap mailto for a free form service (e.g. Formspree) once the email is picked -->
+:::
+
+[Last updated: December 2026]{.updated}
