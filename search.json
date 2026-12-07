@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Stat Star Statistics",
+    "section": "",
+    "text": "Turning monitoring, survey and health data into clear reports and dashboards. \nVerónica Kurka, MS Biostatistics candidate, University of Florida · Wasilla, Alaska\n\nEmail me See my work"
+  },
+  {
+    "objectID": "index.html#intro",
+    "href": "index.html#intro",
+    "title": "Stat Star Statistics",
+    "section": "Hi, I’m Vero",
+    "text": "Hi, I’m Vero\nI help environmental, health and research programs make sense of their data. Before statistics, I worked as a microbiologist at the Alaska DEC Environmental Health Lab, so I know what it takes to produce monitoring data and what it needs to say at the end. I work in English and Spanish."
+  },
+  {
+    "objectID": "index.html#services",
+    "href": "index.html#services",
+    "title": "Stat Star Statistics",
+    "section": "Services",
+    "text": "Services\n\nDashboards for monitoring and program data\nReports and charts for funders, boards and the public\nSurvey analysis\nStatistics for grant proposals and reports\nData cleaning and organizing messy spreadsheets"
+  },
+  {
+    "objectID": "index.html#deliverables",
+    "href": "index.html#deliverables",
+    "title": "Stat Star Statistics",
+    "section": "What you get",
+    "text": "What you get\n\nA written report in plain language\nPublication-ready charts\nAn interactive dashboard, when it fits the project\nDocumented code, so the work can be checked and re-run\nA walkthrough call to go over the results"
+  },
+  {
+    "objectID": "index.html#who",
+    "href": "index.html#who",
+    "title": "Stat Star Statistics",
+    "section": "Who I work with",
+    "text": "Who I work with\nTribal environmental programs, state and federal agencies, nonprofits, health programs, and researchers."
+  },
+  {
+    "objectID": "index.html#work",
+    "href": "index.html#work",
+    "title": "Stat Star Statistics",
+    "section": "Work",
+    "text": "Work\n\nPST Explorer: Alaska shellfish toxin monitoring data\n\nPublic shellfish biotoxin records from Alaska monitoring programs, cleaned and combined into one dataset. I built an interactive explorer so anyone can look up results by site, species and year, and see when toxin levels crossed the safety limit.\nOpen the app \n\n\nMedical appointment no-show risk dashboard\nA public dataset of medical appointments, used to find who misses appointments and why. I cleaned the data, found that longer waits and younger patients go with more no-shows (about 20% overall), and built a baseline logistic regression to help rank patients for reminder outreach. The dashboard lets programs explore no-show rates by wait time, SMS reminders, age and weekday.\nDashboard Code"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Stat Star Statistics",
+    "section": "About",
+    "text": "About\nI’m a QFB (pharmaceutical chemist-biologist) from the Universidad de Guadalajara and an MS Biostatistics (Health Data Science) candidate at the University of Florida, finishing in 2028. At the Alaska DEC Environmental Health Lab I ran PSP bioassays and food, shellfish and water microbiology, with quality control and chain of custody built into every sample. I live in Wasilla and speak Spanish and English."
+  },
+  {
+    "objectID": "index.html#how",
+    "href": "index.html#how",
+    "title": "Stat Star Statistics",
+    "section": "How it works",
+    "text": "How it works\n\nFree 30-minute call. Tell me about your data and what you need from it.\nData check, $300. I look through your data and tell you what it can and can’t answer. If you go ahead, the $300 is credited toward the full project.\nFixed-price project. You get a price before I start, and it doesn’t change unless the scope does."
+  },
+  {
+    "objectID": "index.html#faq",
+    "href": "index.html#faq",
+    "title": "Stat Star Statistics",
+    "section": "FAQ",
+    "text": "FAQ\n\n\nHow much does it cost?\n\nThe data check is $300, credited toward the full project if you go ahead. Full projects are a fixed price, agreed before I start.\n\n\n\nIs my data safe?\n\nYour data stays yours. I never upload it to AI tools, we agree on where it’s stored, tribal programs approve every output before it’s shared, and all of this goes in the contract.\n\n\n\nWhat are your qualifications?\n\nMS Biostatistics (Health Data Science) candidate at the University of Florida, a QFB degree, and lab experience as a microbiologist at the Alaska DEC Environmental Health Lab. See About.\n\n\n\n¿Trabajas en español?\n\nSí. Puedo trabajar contigo, tus reportes y tus encuestas en español o en inglés."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Stat Star Statistics",
+    "section": "Contact",
+    "text": "Contact\n\nEmail: vero@statstarstatistics.com\nLinkedIn: linkedin.com/in/veroquezada\nGitHub: github.com/verokurka\n\n  \n  \n  \n  Send\n\n\n\nLast updated: December 2026"
+  }
+]
